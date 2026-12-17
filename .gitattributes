@@ -1,0 +1,5 @@
+# 맥/윈도우 번갈아 쓸 때 줄바꿈을 LF로 통일
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pt binary
