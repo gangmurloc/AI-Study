@@ -48,7 +48,8 @@ python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-코드는 미션 폴더마다 주피터 노트북(`.ipynb`)으로 진행합니다. VS Code에서 열어도 되고 `jupyter lab`으로 열어도 됩니다.
-커밋 전에는 커널 재시작 후 전체 실행(Restart & Run All)을 한 번 해서, 저장된 출력이 위에서부터 순서대로 돌린 결과가 되게 합니다.
+코드는 VS Code에서 `.py` 파일로 진행합니다. 핵심 구현(예: Value 클래스)은 셀 없는 `.py`에 두고,
+예측·실험은 `# %%` 셀로 나눈 `.py`에서 한 칸씩 실행합니다(Python, Jupyter 확장 필요).
+망가뜨리기 실험 전에는 인터랙티브 창 커널을 재시작해서 숨은 상태가 없게 합니다.
 
 Phase 0은 맥북 CPU로 충분하고, GPU 서버(A5000 x2)는 Phase 1부터 씁니다.
